@@ -504,7 +504,7 @@ This operation returns the number of strong generators of the stabiliser chain
 <Oper Name="BaseStabilizerChain" Arg="S"/>
 <Returns>a record</Returns>
 <Description>
-This operation returns the base of the stabiliser chain <A>S</A> in form 
+This operation returns the base of the stabiliser chain <A>S</A> in the form 
 of a record, which can be used as the <C>Cand</C> component for a stabiliser 
 chain computation. That is, two components are bound, the <C>points</C> 
 component is a list of base points and the <C>ops</C> component is a
