@@ -32,7 +32,7 @@ This file describes changes in the genss package.
 
 ## 1.6.8 (2022-09-26)
 
-- Fix a bug that cold lead to an unexpected error when computing
+- Fix a bug that could lead to an unexpected error when computing
   stabilizers in groups-with-memory
 
 ## 1.6.7 (2022-07-31)
@@ -77,7 +77,7 @@ This file describes changes in the genss package.
 
 - Fix bug where stabilizers did not have the right parent group
 - Fix bug when dealing with diagonal matrix groups
-- Fix bug which sometimes lead to an endless loop in Stab()
+- Fix bug which sometimes led to an endless loop in Stab()
 - Move package repository and website to GitHub
 
 ## 1.5 (2012-05-31)
